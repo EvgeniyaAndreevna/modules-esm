@@ -1,0 +1,13 @@
+{
+  "name": "modules-esm",
+  "version": "1.0.0",
+  "description": "Native ES modules homework",
+  "scripts": {
+    "start": "live-server"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
